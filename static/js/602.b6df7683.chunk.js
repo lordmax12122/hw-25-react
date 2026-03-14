@@ -1,0 +1,2 @@
+"use strict";(globalThis.webpackChunkhw_25_react=globalThis.webpackChunkhw_25_react||[]).push([[602],{602(e,a,t){t.r(a),t.d(a,{default:()=>h});var c=t(43),i=t(847),s=t(579);function h(){const{movieId:e}=(0,i.g)(),[a,t]=(0,c.useState)([]);return(0,c.useEffect)(()=>{(async()=>{const a=await fetch(`https://api.themoviedb.org/3/movie/${e}/credits?api_key=f78e50828d54adc317491ebc0855503b`),c=await a.json();t(c.cast)})()},[e]),(0,s.jsx)("ul",{children:a.map(e=>(0,s.jsx)("li",{children:e.name},e.id))})}}}]);
+//# sourceMappingURL=602.b6df7683.chunk.js.map
