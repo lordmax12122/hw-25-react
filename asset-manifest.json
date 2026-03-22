@@ -1,21 +1,21 @@
 {
   "files": {
     "main.css": "/hw-25-react/static/css/main.509b9603.css",
-    "main.js": "/hw-25-react/static/js/main.169b0676.js",
+    "main.js": "/hw-25-react/static/js/main.e4c507d3.js",
     "static/js/72.e6aff708.chunk.js": "/hw-25-react/static/js/72.e6aff708.chunk.js",
-    "static/js/902.298c01d3.chunk.js": "/hw-25-react/static/js/902.298c01d3.chunk.js",
+    "static/js/902.927ffd0c.chunk.js": "/hw-25-react/static/js/902.927ffd0c.chunk.js",
     "static/js/602.b6df7683.chunk.js": "/hw-25-react/static/js/602.b6df7683.chunk.js",
     "static/js/242.faa6ea3f.chunk.js": "/hw-25-react/static/js/242.faa6ea3f.chunk.js",
     "index.html": "/hw-25-react/index.html",
     "main.509b9603.css.map": "/hw-25-react/static/css/main.509b9603.css.map",
-    "main.169b0676.js.map": "/hw-25-react/static/js/main.169b0676.js.map",
+    "main.e4c507d3.js.map": "/hw-25-react/static/js/main.e4c507d3.js.map",
     "72.e6aff708.chunk.js.map": "/hw-25-react/static/js/72.e6aff708.chunk.js.map",
-    "902.298c01d3.chunk.js.map": "/hw-25-react/static/js/902.298c01d3.chunk.js.map",
+    "902.927ffd0c.chunk.js.map": "/hw-25-react/static/js/902.927ffd0c.chunk.js.map",
     "602.b6df7683.chunk.js.map": "/hw-25-react/static/js/602.b6df7683.chunk.js.map",
     "242.faa6ea3f.chunk.js.map": "/hw-25-react/static/js/242.faa6ea3f.chunk.js.map"
   },
   "entrypoints": [
     "static/css/main.509b9603.css",
-    "static/js/main.169b0676.js"
+    "static/js/main.e4c507d3.js"
   ]
 }
